@@ -1,0 +1,11 @@
+# Ambiente virtual Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Arquivos temporários do sistema e editores
+.DS_Store
+Thumbs.db
+*.swp

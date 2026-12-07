@@ -10,7 +10,7 @@ const PRODUTOS = [
     subcategoria: "Frutas",
     marca: "Duas Irmas",
     peso: "680g",
-    imagem: "img/geleia-jabuticaba-680g.jpg",
+    imagem: "img/geleia-jabuticaba-680g.webp",
   },
   {
     id: 2,
@@ -21,7 +21,7 @@ const PRODUTOS = [
     subcategoria: "Frutas",
     marca: "Duas Irmas",
     peso: "680g",
-    imagem: "img/doce-laranja-calda-680g.jpg",
+    imagem: "img/doce-laranja-calda-680g.webp",
   },
   {
     id: 3,
@@ -32,7 +32,7 @@ const PRODUTOS = [
     subcategoria: "Frutas",
     marca: "Duas Irmas",
     peso: "680g",
-    imagem: "img/doce-figo-calda-680g.jpg",
+    imagem: "img/doce-figo-calda-680g.webp",
   },
   {
     id: 4,
@@ -43,7 +43,7 @@ const PRODUTOS = [
     subcategoria: "Tradicional",
     marca: "Perola de Minas",
     peso: "400g",
-    imagem: "img/doce-leite-tradicional-400g.jpg",
+    imagem: "img/doce-leite-tradicional-400g.webp",
   },
   {
     id: 5,
@@ -54,7 +54,7 @@ const PRODUTOS = [
     subcategoria: "Zero Acucares",
     marca: "Perola de Minas",
     peso: "400g",
-    imagem: "img/doce-leite-zero-acucares-400g.jpg",
+    imagem: "img/doce-leite-zero-acucares-400g.webp",
   },
   {
     id: 6,
@@ -65,7 +65,7 @@ const PRODUTOS = [
     subcategoria: "Biscoitos",
     marca: "Biscoitos Doce Sabor",
     peso: "270g",
-    imagem: "img/biscoito-beliscao-270g.jpg",
+    imagem: "img/biscoito-beliscao-270g.webp",
   },
   {
     id: 7,
@@ -76,7 +76,7 @@ const PRODUTOS = [
     subcategoria: "Frutas",
     marca: "Duas Irmas",
     peso: "680g",
-    imagem: "img/doce-cidra-coco-680g.jpg",
+    imagem: "img/doce-cidra-coco-680g.webp",
   },
   {
     id: 8,
@@ -87,7 +87,7 @@ const PRODUTOS = [
     subcategoria: "Premium",
     marca: "Perola de Minas",
     peso: "400g",
-    imagem: "img/doce-leite-premium-sem-amido-400g.jpg",
+    imagem: "img/doce-leite-premium-sem-amido-400g.webp",
   },
   {
     id: 9,
@@ -98,7 +98,7 @@ const PRODUTOS = [
     subcategoria: "Sabores",
     marca: "Ivone Doces",
     peso: "680g",
-    imagem: "img/doce-leite-cremoso-geleia-ameixa-680g.jpg",
+    imagem: "img/doce-leite-cremoso-geleia-ameixa-680g.webp",
   },
   {
     id: 10,
@@ -109,7 +109,7 @@ const PRODUTOS = [
     subcategoria: "Sabores",
     marca: "Ivone Doces",
     peso: "680g",
-    imagem: "img/doce-leite-cremoso-maracuja-680g.jpg",
+    imagem: "img/doce-leite-cremoso-maracuja-680g.webp",
   },
   {
     id: 11,
@@ -120,7 +120,7 @@ const PRODUTOS = [
     subcategoria: "Sabores",
     marca: "Ivone Doces",
     peso: "680g",
-    imagem: "img/doce-leite-cremoso-chocolate-680g.jpg",
+    imagem: "img/doce-leite-cremoso-chocolate-680g.webp",
   },
   {
     id: 12,
@@ -131,7 +131,7 @@ const PRODUTOS = [
     subcategoria: "Sabores",
     marca: "Ivone Doces",
     peso: "680g",
-    imagem: "img/doce-leite-cremoso-goiaba-680g.jpg",
+    imagem: "img/doce-leite-cremoso-goiaba-680g.webp",
   },
   {
     id: 13,
@@ -142,7 +142,7 @@ const PRODUTOS = [
     subcategoria: "Sabores",
     marca: "Ivone Doces",
     peso: "680g",
-    imagem: "img/doce-leite-cremoso-amendoim-680g.jpg",
+    imagem: "img/doce-leite-cremoso-amendoim-680g.webp",
   },
   {
     id: 14,
@@ -153,7 +153,7 @@ const PRODUTOS = [
     subcategoria: "Cremosos",
     marca: "Ivone Doces",
     peso: "680g",
-    imagem: "img/doce-goiabada-cremoso-680g.jpg",
+    imagem: "img/doce-goiabada-cremoso-680g.webp",
   },
   {
     id: 15,
@@ -164,7 +164,7 @@ const PRODUTOS = [
     subcategoria: "Cremosos",
     marca: "Ivone Doces",
     peso: "680g",
-    imagem: "img/doce-abobora-cremoso-coco-680g.jpg",
+    imagem: "img/doce-abobora-cremoso-coco-680g.webp",
   },
   {
     id: 16,
@@ -175,7 +175,7 @@ const PRODUTOS = [
     subcategoria: "Cremosos",
     marca: "Ivone Doces",
     peso: "680g",
-    imagem: "img/doce-mamao-ralado-680g.jpg",
+    imagem: "img/doce-mamao-ralado-680g.webp",
   },
   {
     id: 17,
@@ -186,7 +186,7 @@ const PRODUTOS = [
     subcategoria: "Cremosos",
     marca: "Ivone Doces",
     peso: "680g",
-    imagem: "img/doce-cocada-cremosa-680g.jpg",
+    imagem: "img/doce-cocada-cremosa-680g.webp",
   },
   {
     id: 18,
@@ -197,7 +197,7 @@ const PRODUTOS = [
     subcategoria: "Cremosos",
     marca: "Ivone Doces",
     peso: "680g",
-    imagem: "img/doce-cocada-cremosa-cafe-680g.jpg",
+    imagem: "img/doce-cocada-cremosa-cafe-680g.webp",
   },
   {
     id: 19,
@@ -208,7 +208,7 @@ const PRODUTOS = [
     subcategoria: "Cremosos",
     marca: "Ivone Doces",
     peso: "680g",
-    imagem: "img/doce-cocada-cremosa-chocolate-680g.jpg",
+    imagem: "img/doce-cocada-cremosa-chocolate-680g.webp",
   },
   {
     id: 20,
@@ -219,7 +219,7 @@ const PRODUTOS = [
     subcategoria: "Cremosos",
     marca: "Ivone Doces",
     peso: "",
-    imagem: "img/cocada-cuia.jpg",
+    imagem: "img/cocada-cuia.webp",
   },
   {
     id: 21,
@@ -230,7 +230,7 @@ const PRODUTOS = [
     subcategoria: "Frutas",
     marca: "Duas Irmãs",
     peso: "250g",
-    imagem: "img/geleia-morango-250g.jpg",
+    imagem: "img/geleia-morango-250g.webp",
   },
   {
     id: 22,
@@ -241,7 +241,7 @@ const PRODUTOS = [
     subcategoria: "Frutas",
     marca: "Duas Irmãs",
     peso: "250g",
-    imagem: "img/geleia-amora-250g.jpg",
+    imagem: "img/geleia-amora-250g.webp",
   },
   {
     id: 23,
@@ -252,7 +252,7 @@ const PRODUTOS = [
     subcategoria: "Frutas",
     marca: "Duas Irmãs",
     peso: "250g",
-    imagem: "img/geleia-frutas-vermelhas-250g.jpg",
+    imagem: "img/geleia-frutas-vermelhas-250g.webp",
   },
   {
     id: 24,
@@ -263,7 +263,7 @@ const PRODUTOS = [
     subcategoria: "Pães de Mel",
     marca: "Siareg",
     peso: "790g",
-    imagem: "img/pao-mel-caixa-790g.jpg",
+    imagem: "img/pao-mel-caixa-790g.webp",
   },
   {
     id: 25,
@@ -274,7 +274,7 @@ const PRODUTOS = [
     subcategoria: "Manteigas",
     marca: "Paumo",
     peso: "400g",
-    imagem: "img/manteiga-sal-400g.jpg",
+    imagem: "img/manteiga-sal-400g.webp",
   },
   {
     id: 26,
@@ -285,7 +285,7 @@ const PRODUTOS = [
     subcategoria: "Queijos",
     marca: "",
     peso: "",
-    imagem: "img/queijo-fresco.jpg",
+    imagem: "img/queijo-fresco.webp",
   },
   {
     id: 27,
@@ -296,7 +296,7 @@ const PRODUTOS = [
     subcategoria: "Pururuca",
     marca: "Porkão",
     peso: "120g",
-    imagem: "img/pururuca-pimenta-120g.jpg",
+    imagem: "img/pururuca-pimenta-120g.webp",
   },
   {
     id: 28,
@@ -307,7 +307,7 @@ const PRODUTOS = [
     subcategoria: "Pururuca",
     marca: "Porkão",
     peso: "120g",
-    imagem: "img/pururuca-limao-120g.jpg",
+    imagem: "img/pururuca-limao-120g.webp",
   },
   {
     id: 29,
@@ -318,7 +318,7 @@ const PRODUTOS = [
     subcategoria: "Pururuca",
     marca: "Porkão",
     peso: "120g",
-    imagem: "img/pururuca-tradicional-120g.jpg",
+    imagem: "img/pururuca-tradicional-120g.webp",
   },
   {
     id: 30,
@@ -329,7 +329,7 @@ const PRODUTOS = [
     subcategoria: "Pururuca",
     marca: "Porkão",
     peso: "120g",
-    imagem: "img/pururuca-defumado-120g.jpg",
+    imagem: "img/pururuca-defumado-120g.webp",
   },
   {
     id: 31,
@@ -340,7 +340,7 @@ const PRODUTOS = [
     subcategoria: "Pururuca",
     marca: "Porkão",
     peso: "120g",
-    imagem: "img/pururuca-alho-trufado-120g.jpg",
+    imagem: "img/pururuca-alho-trufado-120g.webp",
   },
   {
     id: 32,
@@ -351,6 +351,28 @@ const PRODUTOS = [
     subcategoria: "Pães de Mel",
     marca: "Siareg",
     peso: "44g",
-    imagem: "img/pao-mel-unidade-44g.jpg",
+    imagem: "img/pao-mel-unidade-44g.webp",
+  },
+  {
+    id: 33,
+    nome: "Pão de Queijo",
+    detalhe: "Balde 1Kg",
+    preco: 25.0,
+    categoria: "Salgados",
+    subcategoria: "Pães de Queijo",
+    marca: "Saboris",
+    peso: "1Kg",
+    imagem: "img/pao-queijo-1kg.webp",
+  },
+  {
+    id: 34,
+    nome: "Pão de Queijo",
+    detalhe: "Balde 4Kg",
+    preco: 65.0,
+    categoria: "Salgados",
+    subcategoria: "Pães de Queijo",
+    marca: "Saboris",
+    peso: "4Kg",
+    imagem: "img/pao-queijo-4kg.webp",
   },
 ];
